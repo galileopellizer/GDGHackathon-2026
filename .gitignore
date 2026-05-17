@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.env/
+.venv/
+
+# Data files — videos and large files
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.MOV
+*.mkv
+
+# Data files — Excel
+*.xlsx
+*.xls
+
+# MATLAB files
+*.m
+*.mat
+*.slx
+*.mlx
+
+# Results — CSVs (keep structure, ignore data)
+results/*.csv
+
+# Edge images
+edges/
+
+# Original GDG Hackathon data folder
+GDG_Hackathon/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
